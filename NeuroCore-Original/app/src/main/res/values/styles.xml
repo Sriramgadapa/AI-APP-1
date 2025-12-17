@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NeuroCore" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#1a1a1a</item>
+        <item name="android:colorPrimaryDark">#000000</item>
+        <item name="android:colorAccent">#00ff00</item>
+        <item name="android:windowBackground">#1a1a1a</item>
+        <item name="android:textColorPrimary">#ffffff</item>
+    </style>
+</resources>

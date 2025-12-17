@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeuroCore</string>
+    <string name="accessibility_service_description">NeuroCore Accessibility Service enables intelligent automation across multiple apps</string>
+    <string name="app_label_short">NeuroCore</string>
+    <string name="notification_title">NeuroCore Running</string>
+    <string name="notification_message">Automation suite is active</string>
+</resources>

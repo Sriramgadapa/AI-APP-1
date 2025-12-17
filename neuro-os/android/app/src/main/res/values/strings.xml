@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NeuroOS</string>
+    <string name="title_activity_main">NeuroOS</string>
+    <string name="package_name">com.neuroos.ai</string>
+    <string name="custom_url_scheme">com.neuroos.ai</string>
+</resources>

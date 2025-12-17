@@ -1,0 +1,7 @@
+-dontwarn **
+-keep class com.neurocore.** { *; }
+-keep class timber.** { *; }
+-keep class androidx.** { *; }
+-keep class kotlinx.** { *; }
+-keepattributes Signature
+-keepattributes SourceFile,LineNumberTable
