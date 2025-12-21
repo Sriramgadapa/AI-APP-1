@@ -1,0 +1,35 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  name      String?
+  role      String   @default("USER") // ADMIN, USER
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model SystemLog {
+  id        String   @id @default(uuid())
+  level     String   // INFO, WARN, ERROR, CRITICAL
+  source    String   // Component name (e.g., "Overlord", "Network")
+  message   String
+  metadata  String?  // JSON string
+  timestamp DateTime @default(now())
+}
+
+model EngineState {
+  id          String   @id @default(uuid())
+  engineType  String   @unique // OVERLORD, GAMER, etc.
+  status      String   // ONLINE, OFFLINE, PROCESSING, ERROR
+  load        Float    @default(0.0)
+  lastActive  DateTime @default(now())
+  meta        String?  // JSON specific state
+}
